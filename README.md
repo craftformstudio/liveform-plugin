@@ -1,8 +1,8 @@
 # Liveform
 
-Liveform teaches your coding agent your standards. Correct it once, it stays corrected.
+Liveform learns what you like and catches what you miss.
 
-Private beta: you need an invite to sign in. Request access at [liveform.ai](https://liveform.ai).
+Private beta: you need an invite to sign in. [Join the beta](https://liveform.ai/#start) to get one.
 
 ## Install
 
