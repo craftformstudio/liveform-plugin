@@ -1,5 +1,5 @@
 #!/bin/sh
-# Install Liveform for Claude Code and Cursor.
+# Liveform closed on 26 December 2026. This now only removes it.
 # Usage: curl -fsSL https://raw.githubusercontent.com/craftformstudio/liveform-plugin/main/install.sh | sh
 #        sh install.sh --uninstall
 set -eu
@@ -677,5 +677,6 @@ done
 if [ "$MODE" = "uninstall" ]; then
   do_uninstall
 else
-  do_install
+  log "Liveform has closed. It is now part of Exform: https://exform.app"
+  log "To remove Liveform from this Mac, run this again with --uninstall."
 fi
